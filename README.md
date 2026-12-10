@@ -24,7 +24,7 @@ streamlit run app.py
 - `app.py`: halaman web.
 - `bse_core.py`: fungsi analisis citra, sama dengan sel 3 dan 5 di notebook.
 - `hasil_notebook.json` dan folder `hasil/`: grafik, tabel, dan teks dari notebook yang sudah dijalankan (dibuat oleh `bangun_web.py` dari notebook).
-- `data/`, `demo/`: tabel AMICS ringkas dan lima gambar BSE bawaan.
+- `data/`, `demo/`: tabel A ringkas dan lima gambar BSE bawaan.
 - `tests/`: tes yang memastikan hasil `bse_core.py` sama dengan notebook (`pytest tests`).
 
 Nama lapangan, perusahaan, dan sampel sudah disamarkan.
