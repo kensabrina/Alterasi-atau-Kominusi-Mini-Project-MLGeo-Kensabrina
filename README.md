@@ -1,12 +1,12 @@
 # Alterasi atau Kominusi? Project MLGeo Kensa
 
-Web Streamlit untuk project Machine Learning in Geology (SCGL604169). Isinya sama dengan notebook Colab di folder `notebook/`.
+Web Streamlit untuk project Machine Learning in Geology. Isinya sama dengan notebook Colab di folder `notebook/`.
 
 ## Isi aplikasi
 - **Analisis citra BSE** (dihitung langsung). Dua cara masukan:
-  - Pakai data yang ada: pilih salah satu dari lima sampel (konsentrat dan empat fraksi tailing). Hasilnya termasuk perkiraan Cu dari tabel AMICS.
-  - Upload foto BSE sendiri: hasilnya area terang, jumlah objek terang, dan peta kelas. Kadar Cu tidak dihitung karena butuh tabel AMICS.
-- **Tab lain**: hasil notebook pada data bawaan (grafik, tabel, dan teks): rumus Cu, konsentrat, tailing, uji ke peta AMICS dan EDS, Cu per fraksi, alterasi atau kominusi, dan batasan.
+  - Pakai data yang ada: pilih salah satu dari lima sampel (konsentrat dan empat fraksi tailing). Hasilnya termasuk perkiraan Cu dari tabel A.
+  - Upload foto BSE sendiri: hasilnya area terang, jumlah objek terang, dan peta kelas. Kadar Cu tidak dihitung karena butuh tabel A.
+- **Tab lain**: hasil notebook pada data bawaan (grafik, tabel, dan teks): rumus Cu, konsentrat, tailing, uji ke peta A dan EDS, Cu per fraksi, alterasi atau kominusi, dan batasan.
 
 Kecerahan BSE tidak menentukan jenis mineral, jadi kelompok dinamai Phase 1, 2, dst.
 
